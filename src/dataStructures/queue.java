@@ -3,7 +3,6 @@ package dataStructures;
 public class queue <T extends Comparable<T>> {
    
 
-    // 'protected' means "private except to child classes"
     protected T[] queue;
     protected int front;
     protected int rear;
