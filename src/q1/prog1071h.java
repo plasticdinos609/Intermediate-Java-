@@ -52,7 +52,7 @@ public class prog1071h {
                             * inventory[Integer.parseInt(split[1]) - 1][2];
                 }
             }
-            System.out.println("New stock: ");
+            System.out.println("New stock: "); 
             for (int x = 0; x < 10; x++) {
                 for (int y = 0; y < 3; y++) {
                     System.out.print(inventory[x][y] + " ");
