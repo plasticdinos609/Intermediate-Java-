@@ -13,7 +13,7 @@ public class prog1071h {
             var input = new Scanner(new File("Langdat/bginvtry.txt"));
             queueStack<String> wha = new queueStack<>();
             double[][] inventory = new double[10][3];
-            double totalmoney = 0;
+            
             System.out.println("Sarting Stock: ");
             for (int x = 0; x < 10; x++) {
                 for (int y = 0; y < 3; y++) {
